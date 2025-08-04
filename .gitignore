@@ -1,0 +1,6 @@
+.env
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+src/memory_control_lab/chroma-storage/

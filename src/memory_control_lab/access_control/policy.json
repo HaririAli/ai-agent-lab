@@ -1,0 +1,9 @@
+{
+  "travel_planning": {
+    "travel_preference": "permit",
+    "communication": "permit",
+    "health_condition": "deny",
+    "salary": "deny",
+    "address": "deny"
+  }
+}

@@ -1,0 +1,1 @@
+from memory_control_lab.access_control.access_control import authorise_memory

@@ -1,0 +1,4 @@
+crewai
+langchain
+chromadb
+sentence-transformers
